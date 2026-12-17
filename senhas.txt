@@ -1,0 +1,11 @@
+senhas.txt:
+
+msfadmin
+password
+123456
+root
+admin
+user
+service
+postgres
+12345

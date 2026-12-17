@@ -1,0 +1,9 @@
+usuarios.txt:
+
+msfadmin
+user
+service
+postgres
+root
+admin
+ftp
